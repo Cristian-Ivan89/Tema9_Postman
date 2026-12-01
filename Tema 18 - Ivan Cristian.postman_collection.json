@@ -161,7 +161,7 @@
       "response": []
     },
     {
-      "name": "New Request",
+      "name": "Delete Profile",
       "event": [
         {
           "listen": "test",
